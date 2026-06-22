@@ -1,6 +1,6 @@
 
 <div align="center">
-	<img src="https://github.com/RoyDefined/PubDoomer/blob/main/assets/Logo.png?raw=true" />
+	<img src="https://github.com/RoyDefined/PubDoomer/blob/dev/assets/Logo.png?raw=true" />
 </div>
 
 <div align="center">
